@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+output/
+saved_model/
+Gpt-vs-Human-Text-Classification/
+.ipynb_checkpoints/
